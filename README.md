@@ -4,7 +4,8 @@
 - 💞️ I'm open to exciting collaborations and always eager to learn from fellow developers.
 - 📫 Let's connect! Reach me at pranshusingh883@gmail.com or find me on LinkedIn- https://www.linkedin.com/in/pranshu-singh-baghel.
 - 🚀 Check out my projects below and let me know what you think. Thanks
-- This is Freelance Profile:- https://www.fiverr.com/pranshu23_singh?public_mode=true
+- This is Freelance Profile:- https://pranshu-singh-portfolio.netlify.app/
+- new one https://www.fiverr.com/pranshu23_singh?public_mode=true
 
 **Projects I have done:- **
 - Affiliate Ecommerce Store - https://affiliateecommercestore.netlify.app/
